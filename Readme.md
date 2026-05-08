@@ -1,4 +1,9 @@
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io)
+[![License](https://img.shields.io/badge/License-Educational-green.svg)]()
+
 # 🇮🇪 Consumer Loan Underwriting & Default Prediction System
+
 
 Built with Python + Streamlit 🇮🇪
 
@@ -6,6 +11,7 @@ A machine learning-powered consumer loan underwriting system designed for the Ir
 This project combines Irish lending regulations, default prediction, and macroeconomic stress testing into an interactive dashboard.
 
 ---
+
 
 ## 🚀 Features
 
