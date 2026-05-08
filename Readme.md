@@ -2,7 +2,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io)
 [![License](https://img.shields.io/badge/License-Educational-green.svg)]()
 
-# 🇮🇪 Consumer Loan Underwriting & Default Prediction System
+#Consumer Loan Underwriting & Default Prediction System
 
 
 Built with Python + Streamlit 🇮🇪
@@ -200,4 +200,4 @@ This project demonstrates how machine learning can enhance traditional loan unde
 
 ---
 
-Built with Python + Streamlit 🇮🇪
+Built with Python + Streamlit
