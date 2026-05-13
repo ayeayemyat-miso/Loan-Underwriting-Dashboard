@@ -11,6 +11,8 @@ A machine learning-powered consumer loan underwriting system designed for the Ir
 This project combines Irish lending regulations, default prediction, and macroeconomic stress testing into an interactive dashboard.
 
 ---
+## Live Dashboard Link 
+https://loan-underwriting-dashboard-budorwqln62zhkzkvfo6kx.streamlit.app/
 
 
 ## 🚀 Features
